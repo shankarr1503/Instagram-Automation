@@ -1,0 +1,19 @@
+# Python dependencies for Instagram Content Automation Engine
+
+# core libraries
+openai
+requests
+pillow
+moviepy
+schedule
+pandas
+
+# Optional for image generation
+# diffusers provides Stable Diffusion support
+# torch is required by diffusers
+# you may pin versions depending on your CUDA setup
+# diffusers
+torch
+
+# For typing and development
+python-dotenv
